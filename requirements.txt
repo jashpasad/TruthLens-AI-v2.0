@@ -1,0 +1,9 @@
+streamlit>=1.35
+pdfplumber
+PyMuPDF
+pytesseract
+Pillow
+reportlab
+networkx
+matplotlib
+pandas
